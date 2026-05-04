@@ -1,7 +1,8 @@
 # **Added Article CMS system, emergency webpage and translation system(skeletal)**
 ### 5/5/2026___ Author: Kelvin
 
-------------------------------------------------------------------------------- **ARTICLE CMS SYSTEM** -------------------------------------------------------------------------------
+--------------------------------------------------------- **ARTICLE CMS SYSTEM** ------------------------------------------------------------------------
+
 
 **System Architecture & Data Flow**
 
@@ -48,10 +49,10 @@ To understand how these files "talk" to each other, refer to this dependency str
 • State Management: The system uses a specific localStorage key, editingArticleId, to track whether the editor should behave in "Create" mode or "Update" mode when a user navigates to the page.
 
   
------------------------------------------------------------------------- **EMERGENCY WEBPAGE** ----------------------------------------------------------------
+------------------------------------------------------- **EMERGENCY WEBPAGE** ----------------------------------------------------------------
 
 Nothing much to be said here....emergency.html accessible via the footer as well as articles in the categories of "scam alert" and "urgent warning". Included in case reader read article already then realize kenna scammed and panic. Telephone numbers are actual numbers and can be called if user selects chat apps such as whatsapp.
 
------------------------------------------------------------------------ **TRANSLATION SYSTEM** ----------------------------------------------------------------
+------------------------------------------------------- **TRANSLATION SYSTEM** ----------------------------------------------------------------
 
 At the moment, it's hard coded into the i18n.js file for the following: Navigation bar, footer, emergency.html. IMO, it's a very useful feature considering our country's populace, yet it's 'skeletal' at the moment. To be shelved till someone wants to open up discussion for further development or if i have enough time to change it into something more dynamic. 
